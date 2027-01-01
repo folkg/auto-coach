@@ -30,7 +30,7 @@
     "hono": "catalog:"
   },
   "devDependencies": {
-    "@effect/language-service": "0.72.1",
+    "@effect/language-service": "0.87.5",
     "@effect/vitest": "0.27.0",
     "@types/bun": "catalog:",
     "msw": "2.12.14",
