@@ -13,7 +13,7 @@
     "container:run": "docker run -p 3000:3000 auto-coach-api"
   },
   "dependencies": {
-    "@hono/arktype-validator": "2.0.1",
+    "@hono/arktype-validator": "2.0.4",
     "@sendgrid/mail": "8.1.6",
     "arktype": "catalog:",
     "dotenv": "17.2.3",
